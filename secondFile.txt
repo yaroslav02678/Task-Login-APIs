@@ -1,5 +1,7 @@
 Line 1 changed in git_1
 Line 2 changed in git_1
+Line 1 changed in git_2
+Line 2 changed in git_2
 3
 4
 5
