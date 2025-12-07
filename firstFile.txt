@@ -1,7 +1,7 @@
 1
 2
-3
-4
+Line 3 changed step 7
+Line 4 changed step 7
 5
 6
 7
