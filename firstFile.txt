@@ -4,7 +4,7 @@ Line 3 changed step 7
 Line 4 changed step 7
 Line 5 changed step 8
 Line 6 changed step 8
-7
-8
+Line 7 changed in folder2
+Line 8 changed in folder2
 9
 10
